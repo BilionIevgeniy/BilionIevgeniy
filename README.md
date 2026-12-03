@@ -10,7 +10,7 @@ Frontend Developer with **3.5+ years of commercial experience** building scalabl
 
 I specialize in production-grade React applications with a strong focus on **clean architecture, performance, and maintainability**. I also have hands-on fullstack experience — building backend logic with Node.js, NestJS and working with PostgreSQL in real production systems.
 
-Currently deepening my expertise through a state-funded **IHK Weiterbildung** at Developer Akademie Germany — focusing on Angular, modern frontend architecture, and AI-powered development workflows.
+Completed a state-funded **IHK retraining as Softwareentwickler (Frontend focus)** at Developer Akademie in September 2026 (Angular, modern frontend architecture, AI-powered development workflows). Since then I have been building **DevStash**, a production-grade Next.js SaaS.
 
 ---
 
@@ -52,13 +52,26 @@ Currently deepening my expertise through a state-funded **IHK Weiterbildung** at
 
 ---
 
+## ⭐ Featured Project
+
+**[DevStash](https://devstash.ievgenbilion.de)** · [code](https://github.com/BilionIevgeniy/devstash) — a developer knowledge hub for snippets, prompts, notes, files and collections
+- Next.js 16 (App Router, Server Components, Server Actions), React 19, TypeScript, Tailwind v4
+- Prisma + PostgreSQL (Neon, Frankfurt), Auth.js (email + GitHub), Stripe subscriptions (test mode), Cloudflare R2 uploads, OpenAI features, EN/DE
+- Tested at every level: unit, integration on a real Postgres, Storybook story tests with axe, Playwright e2e and visual baselines; required CI checks on every PR
+- 39 Architecture Decision Records
+- Started as my project in the Udemy course *Coding With AI – Planning To Production*, then extended and hardened on my own with an AI coding agent through a spec → plan review → implementation → code review workflow
+
+**Next (planned): Turnus** — a multi-tenant B2B SaaS for small German heating and plumbing (SHK) firms: it turns the yearly maintenance cycle into self-service, from due contracts and postal-code tour days to customer self-booking, an offline-capable technician checklist and a signed PDF report.
+
+---
+
 ## 🎓 Education & Development
 
 - 🎓 **Softwareentwickler (IHK) – Frontend Focus** · Developer Akademie
-  `Feb 2026 – Sep 2026` · Angular, Supabase, modern frontend architecture
+  `Feb 2026 – Sep 2026 · completed` · Angular, Supabase, modern frontend architecture
 
-- 🤖 **Coding With AI – Planning To Production** · Udemy *(in progress)*
-  `2026` · AI workflow, prompt engineering, LLM API integration, MCP, Next.js SaaS
+- 🤖 **Coding With AI – Planning To Production** · Udemy
+  `2026 · completed Nov 2026` · AI workflow, prompt engineering, LLM API integration, MCP, Next.js SaaS (project: DevStash)
 
 - 🏛 **Bachelor & Specialist** · Odessa State Academy of Civil Engineering
   `2007 – 2012` · Technical & analytical foundation
